@@ -1,0 +1,1 @@
+Nenhum gasto realizado até o momento.
